@@ -1,2 +1,5 @@
-/mbrfs-poc
-/shadowmbr-poc
+/shadowmbr-demo
+/shadowmbr-bench
+/cmd/shadowmbr-demo/shadowmbr-demo
+/cmd/shadowmbr-bench/shadowmbr-bench
+*.log
